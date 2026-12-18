@@ -7,10 +7,55 @@
 
       <div id="xie" style="margin-top: -6em; position: absolute"></div>
       <header>
-	<h4>Implementing Type Inference, Efficiently</h4>
+      	<h4>Implementing Type Inference, Efficiently</h4>
         <p>Ningning Xie</p>
       </header>
       <p>
+        To be described.
+      </p>
+
+      <div id="xie" style="margin-top: -6em; position: absolute"></div>
+      <header>
+      	<h4>Scaling Type-"Out"ference for Kotlin</h4>
+        <p>Ross Tate</p>
+      </header>
+      <p>
+        Hindley-Milner type-inference doesn't support type-inference, and even 
+        basic algebraic-subtyping features make type-checking exponential time. 
+        Meanwhile, many major industry languages support inference and subtyping 
+        through clever but unreliable techniques. 
+        In these lectures, I'll introduce type-consistency, which is a variation 
+        on typing that supports subtyping and inference while being decidable in 
+        polynomial time by using type-outference. Then I'll show how we're scaling 
+        these techniques to efficiently and reliably support Kotlin's many features, 
+        and even how we're using them to design new features for the language.
+      </p>
+
+      <div id="xie" style="margin-top: -6em; position: absolute"></div>
+      <header>
+      	<h4>The trials and tribulations of formal semantics for systems programming languages</h4>
+        <p>Ralf Jung</p>
+      </header>
+      <p>
+Systems programming languages like Rust, C++, and C are trying to strike a
+balance between giving the programmer direct access to low-level hardware
+details and allowing the compiler to analyze the code and perform non-trivial
+optimizations. This means that the contract between the programmer and the
+compiler ends up being highly non-trivial. Violations of that contract are
+typically considered "undefined behavior", which can lead to crashes, security
+vulnerabilities, and, as legend has it, even nasal demons. Properly
+understanding this contract is therefore of utmost importance for compiler
+writers and programmers alike -- even more so if those programmers are no longer
+writing code by hand, but are using verification tools to verify
+machine-generated code at scale.
+
+In these lectures we will look at some of the surprising emergent behavior that
+arises when combining many apparently "obvious" optimizations. We will discuss
+how C accidentally made pointers a lot more complicated than most programmers
+think they are, we will see how formal methods can be used to chart a safe
+passage through the design space of programming language semantics, and how
+practical tools can help language designers gain confidence in their semantics
+and help programmers gain confidence in their code.
       </p>
 
 
